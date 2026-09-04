@@ -1,0 +1,56 @@
+:root {
+    
+    /* UI Colors */
+    --text-dark: #1a1a1a;
+    --text-muted: #555;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+    
+    /* Elevation & Effects */
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+ 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+ 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.main-header {
+    position: sticky;
+    top: 0;
+    background: var(--white);
+    padding: 1rem 5%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+ 
+.header-container {
+    display: flex;
+    
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+ 
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+ 
