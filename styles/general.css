@@ -1,0 +1,27 @@
+:root {
+    
+    /* UI Colors */
+    --text-dark: #1a1a1a;
+    --text-muted: #555;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+    
+    /* Elevation & Effects */
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+ 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+ 
