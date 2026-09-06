@@ -3,16 +3,16 @@ import { students } from "../Data/students.js";
 import {
     addToAttendance,
     getTodayAttendance
-} from "../Data/attendance.js";
+} from "../Data/absent.js";
 
 const listContainer = document.querySelector('.js-list-container');
 const saveButton = document.querySelector('.js-save');
 const totalContainer = document.querySelector('.js-total');
-
-
+const url = new URL(window.location.href);
+const className = url.searchParams.get('class');
 function getClassData() {
     return students.find(
-        studentList => studentList.class === "s1A"
+        studentList => studentList.class === className
     );
 }
 
@@ -20,10 +20,7 @@ function getClassData() {
 function renderStudentList() {
     let studentHtml = '';
 
-    students.forEach(studentList => {
-        if (studentList.class === "s1A") {
-
-            studentList.listOfStudents.forEach(student => {
+    classData.listOfStudents.forEach(student => {
 
                 studentHtml += `
                     <div>
@@ -33,7 +30,7 @@ function renderStudentList() {
                             id="${student.id}"
                             name="${student.id}"
                             data-student-id="${student.id}"
-                            data-class-name="${studentList.class}"
+                            data-class-name="${classData.class}"
                         >
 
                         <label for="${student.id}">
@@ -43,8 +40,7 @@ function renderStudentList() {
                 `;
 
             });
-        }
-    });
+    
 
     listContainer.innerHTML = studentHtml;
 }
@@ -101,10 +97,10 @@ listContainer.addEventListener('change', (event) => {
     const checkbox = event.target;
 
     const studentId = checkbox.dataset.studentId;
-    const className = checkbox.dataset.className;
+    const checkboxClassName = checkbox.dataset.className;
 
     const classData = students.find(
-        studentList => studentList.class === className
+        studentList => studentList.class === checkboxClassName
     );
 
     const student = classData.listOfStudents.find(
