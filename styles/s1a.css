@@ -24,6 +24,27 @@ body {
     color: #666;
     font-size: 0.95rem;
 }
+/* Back navigation */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    color: var(--text-dark);
+    background-color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.back-link:hover {
+    background-color: #e9ecef;
+    transform: translateX(-2px);
+}
 
 /* Student list */
 .list-container {
