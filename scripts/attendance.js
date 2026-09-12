@@ -9,15 +9,18 @@ const listContainer = document.querySelector('.js-list-container');
 const saveButton = document.querySelector('.js-save');
 const totalContainer = document.querySelector('.js-total');
 const container = document.querySelector('.js-container');
-const url = new URL(window.location.href);
 const className = url.searchParams.get('class');
 const backLink = document.querySelector('.back-link');
 const dateParagraph = document.querySelector('.date');
-dateParagraph.textContent = dayjs().format("MMMM D, YYYY");
-const level = className.substring(0, 2);
 
+const url = new URL(window.location.href);
+const level = className.substring(0, 2);
 backLink.href = `${level}.html`;
 backLink.textContent = `← Back to ${level.toUpperCase()}`;
+
+dateParagraph.textContent = dayjs().format("MMMM D, YYYY");
+
+
 function getClassData() {
     return students.find(
         studentList => studentList.class === className
