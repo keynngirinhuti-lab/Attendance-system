@@ -9,11 +9,11 @@ const listContainer = document.querySelector('.js-list-container');
 const saveButton = document.querySelector('.js-save');
 const totalContainer = document.querySelector('.js-total');
 const container = document.querySelector('.js-container');
-const className = url.searchParams.get('class');
 const backLink = document.querySelector('.back-link');
 const dateParagraph = document.querySelector('.date');
 
 const url = new URL(window.location.href);
+const className = url.searchParams.get('class');
 const level = className.substring(0, 2);
 backLink.href = `${level}.html`;
 backLink.textContent = `← Back to ${level.toUpperCase()}`;
