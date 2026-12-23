@@ -87,7 +87,7 @@ A local server is recommended because the project uses JavaScript modules.
 
 ## Author
 
-**Keyn Ngirinhuti**
+**Keyn Ngirinshuti**
 
 GitHub: [@keynngirinhuti-lab](https://github.com/keynngirinhuti-lab)
 
